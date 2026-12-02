@@ -37,7 +37,9 @@ Arisu es una estudiante de inteligencia excepcional que disfruta de los desafío
 
 **Personalidad:** elegante, segura, calculadora, competitiva y muy inteligente.
 
-🎬 **Video del personaje:** https://github.com/user-attachments/assets/31e29279-a7a0-441d-b2b3-e368f8d56f7e
+🎬 **Video del personaje:** 
+
+https://github.com/user-attachments/assets/31e29279-a7a0-441d-b2b3-e368f8d56f7e
 
 ---
 
