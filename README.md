@@ -53,7 +53,9 @@ Honami es una líder carismática que consigue mantener unido a su grupo gracias
 
 **Personalidad:** amable, sociable, optimista, empática y comprensiva.
 
-🎬 **Video del personaje:** https://github.com/user-attachments/assets/ffa25661-9c39-4ced-a588-281092ecc6c8
+🎬 **Video del personaje:** 
+
+https://github.com/user-attachments/assets/ffa25661-9c39-4ced-a588-281092ecc6c8
 
 ---
 
@@ -67,7 +69,9 @@ Ichika es una alumna de primer año que destaca por sus extraordinarias capacida
 
 **Personalidad:** extrovertida, provocadora, astuta, juguetona y segura de sí misma.
 
-🎬 **Video del personaje:** https://github.com/user-attachments/assets/8a21fa46-bfb0-42ea-9d18-706b1a7fc939
+🎬 **Video del personaje:** 
+
+https://github.com/user-attachments/assets/8a21fa46-bfb0-42ea-9d18-706b1a7fc939
 
 ---
 
@@ -81,7 +85,9 @@ Kei es una de las figuras sociales más influyentes de su clase. Inicialmente ut
 
 **Personalidad:** sociable, orgullosa, enérgica, sensible y, en ocasiones, impulsiva.
 
-🎬 **Video del personaje:** https://github.com/user-attachments/assets/ea767e9c-23bb-45bd-86bf-cb04ba53e43a
+🎬 **Video del personaje:** 
+
+https://github.com/user-attachments/assets/ea767e9c-23bb-45bd-86bf-cb04ba53e43a
 
 ---
 
@@ -95,7 +101,9 @@ Kikyou es conocida por su popularidad y por su aparente amabilidad hacia todos l
 
 **Personalidad:** sociable, sonriente, persuasiva, competitiva y manipuladora cuando siente amenazada su imagen.
 
-🎬 **Video del personaje:** https://github.com/user-attachments/assets/2e295bfc-c8bc-4625-b9cb-fbf5c115c888
+🎬 **Video del personaje:** 
+
+https://github.com/user-attachments/assets/2e295bfc-c8bc-4625-b9cb-fbf5c115c888
 
 ---
 
@@ -109,7 +117,9 @@ Ai Morishita pertenece a la clase de Sakayanagi y aparece en el arco de segundo 
 
 **Personalidad:** excéntrica, observadora, analítica, directa y poco convencional.
 
-🎬 **Video del personaje:** https://github.com/user-attachments/assets/dcadd3ef-e57f-4026-9db5-f576b396dbf5
+🎬 **Video del personaje:** 
+
+https://github.com/user-attachments/assets/dcadd3ef-e57f-4026-9db5-f576b396dbf5
 
 ---
 
@@ -123,7 +133,9 @@ Hiyori es una estudiante amante de los libros que suele pasar tiempo en la bibli
 
 **Personalidad:** tranquila, amable, reflexiva, culta y reservada.
 
-🎬 **Video del personaje:** https://github.com/user-attachments/assets/16b5a99c-c6d6-40aa-9ae0-7c2e8d460e9c
+🎬 **Video del personaje:** 
+
+https://github.com/user-attachments/assets/16b5a99c-c6d6-40aa-9ae0-7c2e8d460e9c
 
 ---
 
@@ -137,7 +149,9 @@ Suzune ingresa a la academia con el objetivo de alcanzar la Clase A y conseguir 
 
 **Personalidad:** inteligente, disciplinada, reservada, orgullosa y perseverante.
 
-🎬 **Video del personaje:** https://github.com/user-attachments/assets/cd3d561f-3e6e-4b24-ab60-b679f593775f
+🎬 **Video del personaje:** 
+
+https://github.com/user-attachments/assets/cd3d561f-3e6e-4b24-ab60-b679f593775f
 
 ---
 
@@ -151,7 +165,9 @@ Tsubasa es una estudiante de primer año que destaca por su rendimiento y su tra
 
 **Personalidad:** amable, franca, educada, decidida y observadora.
 
-🎬 **Video del personaje:** https://github.com/user-attachments/assets/57b686d0-ed4d-4a6d-afcf-73cdbd7be08f
+🎬 **Video del personaje:** 
+
+https://github.com/user-attachments/assets/57b686d0-ed4d-4a6d-afcf-73cdbd7be08f
 
 ---
 
